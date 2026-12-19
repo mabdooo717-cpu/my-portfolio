@@ -47,6 +47,78 @@ window.PORTFOLIO_DATA = {
   // Valid grades: Grade 6, Grade 7, Grade 8, Grade 9, Grade 10, Grade 11, Grade 12, All Grades.
   resources: [
     {
+      title: "Relative Clauses & Relative Pronouns",
+      description: "[Temporary description - edit in assets/js/data.js]",
+      category: "PowerPoint Presentations",
+      grade: "All Grades",
+      topic: "Presentation",
+      fileType: "PPTX",
+      file: "assets/documents/presentations/Grammar.pptx"
+    },
+    {
+      title: "Oxford vocab demo M.Abdou",
+      description: "[Temporary description - edit in assets/js/data.js]",
+      category: "PowerPoint Presentations",
+      grade: "All Grades",
+      topic: "Presentation",
+      fileType: "PPTX",
+      file: "assets/documents/presentations/Oxford vocab demo M.Abdou.pptx"
+    },
+    {
+      title: "Past simple",
+      description: "[Temporary description - edit in assets/js/data.js]",
+      category: "PowerPoint Presentations",
+      grade: "All Grades",
+      topic: "Presentation",
+      fileType: "PPTX",
+      file: "assets/documents/presentations/Past simple.pptx"
+    },
+    {
+      title: "Present_Continuous_Interactive_Classroom 2",
+      description: "[Temporary description - edit in assets/js/data.js]",
+      category: "PowerPoint Presentations",
+      grade: "All Grades",
+      topic: "Presentation",
+      fileType: "PPTX",
+      file: "assets/documents/presentations/Present_Continuous_Interactive_Classroom 2.pptx"
+    },
+    {
+      title: "Present_Continuous_Interactive_Classroom",
+      description: "[Temporary description - edit in assets/js/data.js]",
+      category: "PowerPoint Presentations",
+      grade: "All Grades",
+      topic: "Presentation",
+      fileType: "PPTX",
+      file: "assets/documents/presentations/Present_Continuous_Interactive_Classroom.pptx"
+    },
+    {
+      title: "Reading",
+      description: "[Temporary description - edit in assets/js/data.js]",
+      category: "PowerPoint Presentations",
+      grade: "All Grades",
+      topic: "Presentation",
+      fileType: "PPTX",
+      file: "assets/documents/presentations/Reading.pptx"
+    },
+    {
+      title: "The 4 English skills",
+      description: "[Temporary description - edit in assets/js/data.js]",
+      category: "PowerPoint Presentations",
+      grade: "All Grades",
+      topic: "Presentation",
+      fileType: "PPTX",
+      file: "assets/documents/presentations/The 4 English skills.pptx"
+    },
+    {
+      title: "Training Course 1",
+      description: "[Temporary description - edit in assets/js/data.js]",
+      category: "PowerPoint Presentations",
+      grade: "All Grades",
+      topic: "Presentation",
+      fileType: "PPTX",
+      file: "assets/documents/presentations/Training Course 1.pptx"
+    },
+    {
       title: "Present Simple",
       description: "present simple",
       category: "Grammar Exercises",
