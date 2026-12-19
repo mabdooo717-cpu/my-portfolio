@@ -80,17 +80,6 @@ window.PORTFOLIO_DATA = {
       file: "assets/documents/presentations/Past simple.pptx"
     },
     {
-      title: "Present_Continuous_Interactive_Classroom 2",
-      description: "[Temporary description - edit in assets/js/data.js]",
-      category: "PowerPoint Presentations",
-      grade: "All Grades",
-      topic: "Presentation",
-      fileType: "PPTX",
-      preview: "assets/images/resources/ppt-previews/Present_Continuous_Interactive_Classroom-2.png",
-      previewAlt: "Preview image of Present_Continuous_Interactive_Classroom 2.pptx",
-      file: "assets/documents/presentations/Present_Continuous_Interactive_Classroom 2.pptx"
-    },
-    {
       title: "Present_Continuous_Interactive_Classroom",
       description: "[Temporary description - edit in assets/js/data.js]",
       category: "PowerPoint Presentations",
