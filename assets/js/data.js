@@ -47,234 +47,234 @@ window.PORTFOLIO_DATA = {
   // Valid grades: Grade 6, Grade 7, Grade 8, Grade 9, Grade 10, Grade 11, Grade 12, All Grades.
   resources: [
     {
-      title: "[Temporary title — edit for images/5.jpeg]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "Present Simple",
+      description: "present simple",
       category: "Grammar Exercises",
       grade: "All Grades",
       topic: "Grammar",
       fileType: "IMAGE",
       preview: "images/5.jpeg",
-      previewAlt: "[Temporary alt text — edit to describe images/5.jpeg]"
+      previewAlt: "Teaching material image for present simple."
     },
     {
-      title: "[Temporary title — edit for images/6.jpg]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "Present Continuous",
+      description: "present continuous",
       category: "Grammar Exercises",
       grade: "All Grades",
       topic: "Grammar",
       fileType: "IMAGE",
       preview: "images/6.jpg",
-      previewAlt: "[Temporary alt text — edit to describe images/6.jpg]"
+      previewAlt: "Teaching material image for present continuous."
     },
     {
-      title: "[Temporary title — edit for images/7.jpeg]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "Past Simple",
+      description: "past simple",
       category: "Grammar Exercises",
       grade: "All Grades",
       topic: "Grammar",
       fileType: "IMAGE",
       preview: "images/7.jpeg",
-      previewAlt: "[Temporary alt text — edit to describe images/7.jpeg]"
+      previewAlt: "Teaching material image for past simple."
     },
     {
-      title: "[Temporary title — edit for images/8.jpeg]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "Past Continuous",
+      description: "past continuous",
       category: "Grammar Exercises",
       grade: "All Grades",
       topic: "Grammar",
       fileType: "IMAGE",
       preview: "images/8.jpeg",
-      previewAlt: "[Temporary alt text — edit to describe images/8.jpeg]"
+      previewAlt: "Teaching material image for past continuous."
     },
     {
-      title: "[Temporary title — edit for images/9.jpeg]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "Future Simple",
+      description: "future simple",
       category: "Grammar Exercises",
       grade: "All Grades",
       topic: "Grammar",
       fileType: "IMAGE",
       preview: "images/9.jpeg",
-      previewAlt: "[Temporary alt text — edit to describe images/9.jpeg]"
+      previewAlt: "Teaching material image for future simple."
     },
     {
-      title: "[Temporary title — edit for images/10.png]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "General Vocabulary 1",
+      description: "general vocab",
       category: "Vocabulary",
       grade: "All Grades",
       topic: "Vocabulary",
       fileType: "IMAGE",
       preview: "images/10.png",
-      previewAlt: "[Temporary alt text — edit to describe images/10.png]"
+      previewAlt: "Teaching material image for general vocabulary."
     },
     {
-      title: "[Temporary title — edit for images/11.png]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "General Vocabulary 2",
+      description: "general vocab",
       category: "Vocabulary",
       grade: "All Grades",
       topic: "Vocabulary",
       fileType: "IMAGE",
       preview: "images/11.png",
-      previewAlt: "[Temporary alt text — edit to describe images/11.png]"
+      previewAlt: "Teaching material image for general vocabulary."
     },
     {
-      title: "[Temporary title — edit for images/12.png]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "General Vocabulary 3",
+      description: "general vocab",
       category: "Vocabulary",
       grade: "All Grades",
       topic: "Vocabulary",
       fileType: "IMAGE",
       preview: "images/12.png",
-      previewAlt: "[Temporary alt text — edit to describe images/12.png]"
+      previewAlt: "Teaching material image for general vocabulary."
     },
     {
-      title: "[Temporary title — edit for images/13.png]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "General Vocabulary 4",
+      description: "general vocab",
       category: "Vocabulary",
       grade: "All Grades",
       topic: "Vocabulary",
       fileType: "IMAGE",
       preview: "images/13.png",
-      previewAlt: "[Temporary alt text — edit to describe images/13.png]"
+      previewAlt: "Teaching material image for general vocabulary."
     },
     {
-      title: "[Temporary title — edit for images/14.png]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "General Vocabulary 5",
+      description: "general vocab",
       category: "Vocabulary",
       grade: "All Grades",
       topic: "Vocabulary",
       fileType: "IMAGE",
       preview: "images/14.png",
-      previewAlt: "[Temporary alt text — edit to describe images/14.png]"
+      previewAlt: "Teaching material image for general vocabulary."
     },
     {
-      title: "[Temporary title — edit for images/15.png]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "General Vocabulary 6",
+      description: "general vocab",
       category: "Vocabulary",
       grade: "All Grades",
       topic: "Vocabulary",
       fileType: "IMAGE",
       preview: "images/15.png",
-      previewAlt: "[Temporary alt text — edit to describe images/15.png]"
+      previewAlt: "Teaching material image for general vocabulary."
     },
     {
-      title: "[Temporary title — edit for images/16.png]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "General Vocabulary 7",
+      description: "general vocab",
       category: "Vocabulary",
       grade: "All Grades",
       topic: "Vocabulary",
       fileType: "IMAGE",
       preview: "images/16.png",
-      previewAlt: "[Temporary alt text — edit to describe images/16.png]"
+      previewAlt: "Teaching material image for general vocabulary."
     },
     {
-      title: "[Temporary title — edit for images/17.png]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "General Vocabulary 8",
+      description: "general vocab",
       category: "Vocabulary",
       grade: "All Grades",
       topic: "Vocabulary",
       fileType: "IMAGE",
       preview: "images/17.png",
-      previewAlt: "[Temporary alt text — edit to describe images/17.png]"
+      previewAlt: "Teaching material image for general vocabulary."
     },
     {
-      title: "[Temporary title — edit for images/18.png]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "General Vocabulary 9",
+      description: "general vocab",
       category: "Vocabulary",
       grade: "All Grades",
       topic: "Vocabulary",
       fileType: "IMAGE",
       preview: "images/18.png",
-      previewAlt: "[Temporary alt text — edit to describe images/18.png]"
+      previewAlt: "Teaching material image for general vocabulary."
     },
     {
-      title: "[Temporary title — edit for images/19.png]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "General Vocabulary 10",
+      description: "general vocab",
       category: "Vocabulary",
       grade: "All Grades",
       topic: "Vocabulary",
       fileType: "IMAGE",
       preview: "images/19.png",
-      previewAlt: "[Temporary alt text — edit to describe images/19.png]"
+      previewAlt: "Teaching material image for general vocabulary."
     },
     {
-      title: "[Temporary title — edit for images/20.png]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "General Vocabulary 11",
+      description: "general vocab",
       category: "Vocabulary",
       grade: "All Grades",
       topic: "Vocabulary",
       fileType: "IMAGE",
       preview: "images/20.png",
-      previewAlt: "[Temporary alt text — edit to describe images/20.png]"
+      previewAlt: "Teaching material image for general vocabulary."
     },
     {
-      title: "[Temporary title — edit for images/21.png]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "General Vocabulary 12",
+      description: "general vocab",
       category: "Vocabulary",
       grade: "All Grades",
       topic: "Vocabulary",
       fileType: "IMAGE",
       preview: "images/21.png",
-      previewAlt: "[Temporary alt text — edit to describe images/21.png]"
+      previewAlt: "Teaching material image for general vocabulary."
     },
     {
-      title: "[Temporary title — edit for images/22.png]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "General Vocabulary 13",
+      description: "general vocab",
       category: "Vocabulary",
       grade: "All Grades",
       topic: "Vocabulary",
       fileType: "IMAGE",
       preview: "images/22.png",
-      previewAlt: "[Temporary alt text — edit to describe images/22.png]"
+      previewAlt: "Teaching material image for general vocabulary."
     },
     {
-      title: "[Temporary title — edit for images/23.png]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "General Vocabulary 14",
+      description: "general vocab",
       category: "Vocabulary",
       grade: "All Grades",
       topic: "Vocabulary",
       fileType: "IMAGE",
       preview: "images/23.png",
-      previewAlt: "[Temporary alt text — edit to describe images/23.png]"
+      previewAlt: "Teaching material image for general vocabulary."
     },
     {
-      title: "[Temporary title — edit for images/24.png]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "General Vocabulary 15",
+      description: "general vocab",
       category: "Vocabulary",
       grade: "All Grades",
       topic: "Vocabulary",
       fileType: "IMAGE",
       preview: "images/24.png",
-      previewAlt: "[Temporary alt text — edit to describe images/24.png]"
+      previewAlt: "Teaching material image for general vocabulary."
     },
     {
-      title: "[Temporary title — edit for images/25.png]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "General Vocabulary 16",
+      description: "general vocab",
       category: "Vocabulary",
       grade: "All Grades",
       topic: "Vocabulary",
       fileType: "IMAGE",
       preview: "images/25.png",
-      previewAlt: "[Temporary alt text — edit to describe images/25.png]"
+      previewAlt: "Teaching material image for general vocabulary."
     },
     {
-      title: "[Temporary title — edit for images/26.png]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "General Vocabulary 17",
+      description: "general vocab",
       category: "Vocabulary",
       grade: "All Grades",
       topic: "Vocabulary",
       fileType: "IMAGE",
       preview: "images/26.png",
-      previewAlt: "[Temporary alt text — edit to describe images/26.png]"
+      previewAlt: "Teaching material image for general vocabulary."
     },
     {
-      title: "[Temporary title — edit for images/27.png]",
-      description: "[Temporary description — add the exact topic and level shown in this image.]",
+      title: "General Vocabulary 18",
+      description: "general vocab",
       category: "Vocabulary",
       grade: "All Grades",
       topic: "Vocabulary",
       fileType: "IMAGE",
       preview: "images/27.png",
-      previewAlt: "[Temporary alt text — edit to describe images/27.png]"
+      previewAlt: "Teaching material image for general vocabulary."
     }
   ],
 

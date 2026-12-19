@@ -381,10 +381,23 @@
 
       visible.forEach(function (item) {
         const card = createEl('article', 'resource-card');
+        const canPreview = Boolean(item.pdfPreview || (item.file && /\.pdf$/i.test(item.file)) || item.preview);
+        const previewAction = function () {
+          if (item.pdfPreview || (item.file && /\.pdf$/i.test(item.file))) {
+            if (!item.file) return;
+            openPdf(item);
+            return;
+          }
+          if (item.preview) openImage(item, item.title);
+        };
         if (item.preview) {
-          const thumb = createEl('div', 'resource-thumb');
+          const thumb = createEl('button', 'resource-thumb');
+          thumb.type = 'button';
+          thumb.className = 'resource-thumb resource-thumb-button';
+          thumb.setAttribute('aria-label', 'Preview ' + (item.title || 'resource image'));
           const img = imagePreview(item);
           thumb.appendChild(img);
+          thumb.addEventListener('click', previewAction);
           card.appendChild(thumb);
         } else {
           const thumb = createEl('div', 'resource-thumb');
@@ -407,14 +420,8 @@
         const actions = createEl('div', 'card-actions');
         const preview = createEl('button', 'btn btn-secondary btn-small', 'Preview');
         preview.type = 'button';
-        if (item.pdfPreview || (item.file && /\.pdf$/i.test(item.file))) {
-          preview.disabled = !item.file;
-          preview.addEventListener('click', function () { openPdf(item); });
-        } else if (item.preview) {
-          preview.addEventListener('click', function () { openImage(item, item.title); });
-        } else {
-          preview.disabled = true;
-        }
+        preview.disabled = !canPreview;
+        preview.addEventListener('click', previewAction);
         actions.appendChild(preview);
 
         const download = createEl('a', 'btn btn-primary btn-small', 'Download');
