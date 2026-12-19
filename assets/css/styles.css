@@ -204,6 +204,7 @@ html[data-theme="dark"] .modal { background: rgba(7,10,22,.72); }
 .about-mark img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
 .about-text { color: #56617c; font-size: 1.03rem; }
 .about-text p { margin: 0 0 14px; }
+html[data-theme="dark"] .about-text { color: #ffffff; }
 .facts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
 .fact { background: white; border: 1px solid var(--line); color: var(--navy); padding: 8px 12px; border-radius: 9px; font-size: .82rem; font-weight: 700; }
 .skills-grid, .philosophy-grid, .card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
