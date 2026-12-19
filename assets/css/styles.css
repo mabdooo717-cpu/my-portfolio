@@ -127,6 +127,28 @@ html[data-theme="dark"] .philosophy-card,
 html[data-theme="dark"] .about-mark,
 html[data-theme="dark"] .fact,
 html[data-theme="dark"] .modal-dialog { background: #151c38; border-color: var(--line); }
+html[data-theme="dark"] .btn:hover:not(:disabled),
+html[data-theme="dark"] .btn:active:not(:disabled),
+html[data-theme="dark"] .filter-btn:hover,
+html[data-theme="dark"] .filter-btn:active,
+html[data-theme="dark"] .filter-btn.active,
+html[data-theme="dark"] .quiz-tab:hover,
+html[data-theme="dark"] .quiz-tab:active,
+html[data-theme="dark"] .quiz-tab.active,
+html[data-theme="dark"] .quiz-option:hover,
+html[data-theme="dark"] .quiz-option:active,
+html[data-theme="dark"] .menu-toggle:hover,
+html[data-theme="dark"] .menu-toggle:active,
+html[data-theme="dark"] .theme-toggle:hover,
+html[data-theme="dark"] .theme-toggle:active,
+html[data-theme="dark"] .modal-close:hover,
+html[data-theme="dark"] .modal-close:active,
+html[data-theme="dark"] .nav-contact:hover,
+html[data-theme="dark"] .nav-contact:active {
+  background: #1F2853;
+  border-color: #4f86f7;
+  color: #eef2ff;
+}
 html[data-theme="dark"] .hero-visual,
 html[data-theme="dark"] .about,
 html[data-theme="dark"] .teaching-gallery,
