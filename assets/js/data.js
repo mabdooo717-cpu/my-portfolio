@@ -39,7 +39,9 @@ window.PORTFOLIO_DATA = {
       alt: "A man wearing glasses and a striped shirt stands in a classroom in front of a projection screen headed 'INTRODUCTION'; two seated people are visible in the foreground.",
       caption: "English Training Course for math and science teachers"
     }
-  ],  // Downloadable teaching materials library.
+  ],
+
+  // Downloadable teaching materials library.
   // Valid categories: PDF Worksheets, Lesson Plans, PowerPoint Presentations,
   // Grammar Exercises, Reading Comprehension, Vocabulary, Revision Sheets.
   // Valid grades: Grade 6, Grade 7, Grade 8, Grade 9, Grade 10, Grade 11, Grade 12, All Grades.
