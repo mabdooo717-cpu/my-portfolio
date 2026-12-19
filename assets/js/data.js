@@ -22,24 +22,6 @@ window.PORTFOLIO_DATA = {
   // Classroom Activities, Teaching Projects.
   gallery: [
     {
-      category: "Classroom Activities",
-      src: "images/1.jpeg",
-      alt: "A man wearing glasses and a white polo shirt stands in a classroom beside a projection screen displaying the heading '2- CONSISTENCY' and bullet points.",
-      caption: "Classroom Management Training For Teachers"
-    },
-    {
-      category: "Classroom Activities",
-      src: "images/3.jpeg",
-      alt: "A man wearing glasses and a white polo shirt stands in a classroom with blue desks, Arabic wall posters, a German flag and a quote poster about education.",
-      caption: "Classroom Management Training For Teachers"
-    },
-    {
-      category: "Classroom Activities",
-      src: "images/2.jpeg",
-      alt: "A man wearing glasses and a striped shirt stands in a classroom in front of a projection screen headed 'INTRODUCTION'; two seated people are visible in the foreground.",
-      caption: "English Training Course for math and science teachers"
-    },
-    {
       category: "Presentations",
       src: "images/1.jpeg",
       alt: "A man wearing glasses and a white polo shirt stands in a classroom beside a projection screen displaying the heading '2- CONSISTENCY' and bullet points.",
@@ -57,8 +39,7 @@ window.PORTFOLIO_DATA = {
       alt: "A man wearing glasses and a striped shirt stands in a classroom in front of a projection screen headed 'INTRODUCTION'; two seated people are visible in the foreground.",
       caption: "English Training Course for math and science teachers"
     }
-  ],
-  // Downloadable teaching materials library.
+  ],  // Downloadable teaching materials library.
   // Valid categories: PDF Worksheets, Lesson Plans, PowerPoint Presentations,
   // Grammar Exercises, Reading Comprehension, Vocabulary, Revision Sheets.
   // Valid grades: Grade 6, Grade 7, Grade 8, Grade 9, Grade 10, Grade 11, Grade 12, All Grades.
