@@ -288,7 +288,6 @@ html[data-theme="dark"] .select-control { background: #151c38; color: #eef2ff; b
 .resource-thumb-button { width: calc(100% + 50px); padding: 0; border: 0; cursor: pointer; text-align: inherit; display: block; }
 .resource-thumb-button:hover img { transform: scale(1.02); }
 .resource-thumb img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; transition: transform .25s ease; }
-.resource-thumb-contain img { object-fit: contain; padding: 10px; background: #fff; }
 .file-badge { display: inline-flex; align-items: center; background: var(--navy); color: white; border-radius: 7px; padding: 4px 9px; font-size: .72rem; font-weight: 800; letter-spacing: .04em; }
 .resource-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
 .resource-meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }

@@ -426,8 +426,7 @@
         if (item.preview) {
           const thumb = createEl('button', 'resource-thumb');
           thumb.type = 'button';
-          const isDocPreview = item.fileType === 'PPTX' || item.fileType === 'PPT' || item.category === 'PowerPoint Presentations';
-          thumb.className = 'resource-thumb resource-thumb-button' + (isDocPreview ? ' resource-thumb-contain' : '');
+          thumb.className = 'resource-thumb resource-thumb-button';
           thumb.setAttribute('aria-label', 'Preview ' + (item.title || 'resource image'));
           const img = imagePreview(item);
           thumb.appendChild(img);
