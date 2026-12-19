@@ -53,15 +53,19 @@ window.PORTFOLIO_DATA = {
       grade: "All Grades",
       topic: "Presentation",
       fileType: "PPTX",
+      preview: "assets/images/resources/ppt-previews/Grammar.png",
+      previewAlt: "Preview image of Grammar.pptx",
       file: "assets/documents/presentations/Grammar.pptx"
     },
     {
-      title: "Oxford vocab demo M.Abdou",
+      title: "Vocabulary Lesson",
       description: "[Temporary description - edit in assets/js/data.js]",
       category: "PowerPoint Presentations",
       grade: "All Grades",
       topic: "Presentation",
       fileType: "PPTX",
+      preview: "assets/images/resources/ppt-previews/Oxford-vocab-demo-M.Abdou.png",
+      previewAlt: "Preview image of Oxford vocab demo M.Abdou.pptx",
       file: "assets/documents/presentations/Oxford vocab demo M.Abdou.pptx"
     },
     {
@@ -71,6 +75,8 @@ window.PORTFOLIO_DATA = {
       grade: "All Grades",
       topic: "Presentation",
       fileType: "PPTX",
+      preview: "assets/images/resources/ppt-previews/Past-simple.png",
+      previewAlt: "Preview image of Past simple.pptx",
       file: "assets/documents/presentations/Past simple.pptx"
     },
     {
@@ -80,6 +86,8 @@ window.PORTFOLIO_DATA = {
       grade: "All Grades",
       topic: "Presentation",
       fileType: "PPTX",
+      preview: "assets/images/resources/ppt-previews/Present_Continuous_Interactive_Classroom-2.png",
+      previewAlt: "Preview image of Present_Continuous_Interactive_Classroom 2.pptx",
       file: "assets/documents/presentations/Present_Continuous_Interactive_Classroom 2.pptx"
     },
     {
@@ -89,6 +97,8 @@ window.PORTFOLIO_DATA = {
       grade: "All Grades",
       topic: "Presentation",
       fileType: "PPTX",
+      preview: "assets/images/resources/ppt-previews/Present_Continuous_Interactive_Classroom.png",
+      previewAlt: "Preview image of Present_Continuous_Interactive_Classroom.pptx",
       file: "assets/documents/presentations/Present_Continuous_Interactive_Classroom.pptx"
     },
     {
@@ -98,6 +108,8 @@ window.PORTFOLIO_DATA = {
       grade: "All Grades",
       topic: "Presentation",
       fileType: "PPTX",
+      preview: "assets/images/resources/ppt-previews/Reading.png",
+      previewAlt: "Preview image of Reading.pptx",
       file: "assets/documents/presentations/Reading.pptx"
     },
     {
@@ -107,6 +119,8 @@ window.PORTFOLIO_DATA = {
       grade: "All Grades",
       topic: "Presentation",
       fileType: "PPTX",
+      preview: "assets/images/resources/ppt-previews/The-4-English-skills.png",
+      previewAlt: "Preview image of The 4 English skills.pptx",
       file: "assets/documents/presentations/The 4 English skills.pptx"
     },
     {
@@ -116,6 +130,8 @@ window.PORTFOLIO_DATA = {
       grade: "All Grades",
       topic: "Presentation",
       fileType: "PPTX",
+      preview: "assets/images/resources/ppt-previews/Training-Course-1.png",
+      previewAlt: "Preview image of Training Course 1.pptx",
       file: "assets/documents/presentations/Training Course 1.pptx"
     },
     {
