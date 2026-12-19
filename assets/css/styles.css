@@ -137,6 +137,7 @@ html[data-theme="dark"] .quiz-tab:active,
 html[data-theme="dark"] .quiz-tab.active,
 html[data-theme="dark"] .quiz-option:hover,
 html[data-theme="dark"] .quiz-option:active,
+html[data-theme="dark"] .quiz-option.selected,
 html[data-theme="dark"] .menu-toggle:hover,
 html[data-theme="dark"] .menu-toggle:active,
 html[data-theme="dark"] .theme-toggle:hover,
@@ -149,6 +150,7 @@ html[data-theme="dark"] .nav-contact:active {
   border-color: #4f86f7;
   color: #eef2ff;
 }
+html[data-theme="dark"] .quiz-option input { accent-color: #7aa7ff; }
 html[data-theme="dark"] .hero-visual,
 html[data-theme="dark"] .about,
 html[data-theme="dark"] .teaching-gallery,
@@ -212,6 +214,7 @@ html[data-theme="dark"] .modal { background: rgba(7,10,22,.72); }
 .skill-icon { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 12px; background: #eff4ff; color: var(--blue-dark); font-size: 1.15rem; font-weight: 800; }
 .skill-card h3, .info-card h3, .project-card h3, .resource-card h3, .certificate-card h3 { margin: 17px 0 8px; font-size: 1.06rem; }
 .skill-card p, .info-card p, .project-card p, .resource-card p, .certificate-card p { color: var(--muted); margin: 0; font-size: .91rem; }
+.philosophy-grid .info-card p { color: var(--ink); }
 .placeholder-note { display: inline-block; margin-top: 14px; color: #6c5688; background: #f7f3ff; border: 1px solid #e2d6f5; border-radius: 999px; padding: 5px 10px; font-size: .74rem; font-weight: 750; }
 
 /* Honest empty states and placeholder visuals */
