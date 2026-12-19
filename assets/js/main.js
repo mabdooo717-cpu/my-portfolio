@@ -313,7 +313,16 @@
 
     function render() {
       grid.replaceChildren();
-      const visible = items.filter(function (item) { return active === 'All' || item.category === active; });
+      let visible = items.filter(function (item) { return active === 'All' || item.category === active; });
+      if (active === 'All') {
+        const seen = new Set();
+        visible = visible.filter(function (item) {
+          const key = (item.src || '') + '|' + (item.caption || '') + '|' + (item.category || '');
+          if (seen.has(key)) return false;
+          seen.add(key);
+          return true;
+        });
+      }
       if (count) count.textContent = visible.length + ' image' + (visible.length === 1 ? '' : 's');
 
       if (!visible.length) {
