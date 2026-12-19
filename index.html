@@ -13,6 +13,15 @@
   <meta property="og:locale" content="en_EG">
   <title>Mahmoud Abdou | English Teacher &amp; Language Educator</title>
   <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var theme = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        if (theme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+      } catch (e) {}
+    })();
+  </script>
   <script src="assets/js/data.js" defer></script>
   <script src="assets/js/main.js" defer></script>
 </head>
@@ -22,7 +31,6 @@
   <header>
     <div class="container nav-wrap">
       <a class="brand" href="#home" aria-label="Mahmoud Abdou home">Mahmoud Abdou</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#philosophy">Teaching Philosophy</a>
@@ -32,6 +40,13 @@
         <a href="#experience">Experience</a>
         <a class="nav-contact" href="#contact">Contact</a>
       </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Toggle dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 14.5A8.5 8.5 0 1 1 9.5 3a7 7 0 0 0 11.5 11.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
     </div>
   </header>
 
@@ -48,7 +63,6 @@
           </div>
         </div>
         <div class="hero-visual">
-          <div class="orbit" aria-hidden="true"></div>
           <img class="hero-image" src="images/hero.jpeg" alt="A bearded man wearing glasses, a black suit jacket and a striped blue tie stands indoors with warm vertical lights and green foliage." loading="eager" decoding="async" width="1254" height="1254">
           <div class="floating-note">Teaching with purpose<span>Communication · Learning · Growth</span></div>
         </div>

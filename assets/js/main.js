@@ -29,6 +29,30 @@
     return box;
   }
 
+  /* Theme toggle */
+  function initThemeToggle() {
+    const button = document.querySelector('.theme-toggle');
+    if (!button) return;
+    const root = document.documentElement;
+
+    function apply(theme) {
+      const dark = theme === 'dark';
+      if (dark) root.setAttribute('data-theme', 'dark');
+      else root.removeAttribute('data-theme');
+      button.setAttribute('aria-pressed', String(dark));
+      button.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+      button.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
+    }
+
+    apply(root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+
+    button.addEventListener('click', function () {
+      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      apply(next);
+    });
+  }
+
   /* Mobile navigation and active link state */
   function initNavigation() {
     const menuButton = $('.menu-toggle');
@@ -619,6 +643,7 @@
   function boot() {
     const year = $('#year');
     if (year) year.textContent = new Date().getFullYear();
+    initThemeToggle();
     initNavigation();
     initModal();
     initProjects();
