@@ -120,8 +120,8 @@ h3 { color: var(--navy); }
 /* About and skills */
 .about { background: var(--soft); }
 .about-grid { display: grid; grid-template-columns: .72fr 1.28fr; gap: 70px; align-items: start; }
-.about-mark { min-height: 230px; border-radius: var(--radius); background: white; border: 1px solid var(--line); display: grid; place-items: center; box-shadow: var(--shadow); }
-.about-mark strong { color: var(--blue); font-size: 5.2rem; letter-spacing: -.1em; }
+.about-mark { min-height: 230px; border-radius: var(--radius); background: white; border: 1px solid var(--line); display: grid; place-items: center; overflow: hidden; box-shadow: var(--shadow); }
+.about-mark img { width: 100%; height: 230px; object-fit: cover; object-position: center; display: block; }
 .about-text { color: #56617c; font-size: 1.03rem; }
 .about-text p { margin: 0 0 14px; }
 .facts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
@@ -307,7 +307,7 @@ footer { padding: 22px 0; color: #74809a; font-size: .82rem; }
   .floating-note { right: 0; bottom: 12px; }
   section { padding: 65px 0; }
   .about-mark { min-height: 150px; }
-  .about-mark strong { font-size: 4.2rem; }
+  .about-mark img { height: 150px; }
   .skills-grid, .philosophy-grid, .card-grid, .gallery-grid, .education-grid, .quiz-tabs { grid-template-columns: 1fr; }
   .job { gap: 9px; padding: 23px; }
   .contact-grid { gap: 28px; }

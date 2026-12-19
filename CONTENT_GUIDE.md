@@ -6,7 +6,7 @@ This portfolio is a static website. All editable content is centralised in:
 
 You can add projects, gallery images, certificates and resources there without changing `index.html`.
 
-The main HTML contains only verified personal information from the original CV/portfolio and the five teaching-philosophy placeholder statements. The sample quiz questions are in `data.js` under `PORTFOLIO_DATA.quizzes`; they are generic practice questions and are not your personal teaching materials.
+The main HTML contains verified personal information from the original CV/portfolio, the five teaching-approach cards you supplied and the Teaching Skills card from your CV. The sample quiz questions are in `data.js` under `PORTFOLIO_DATA.quizzes`; they are generic practice questions and are not your personal teaching materials.
 
 ---
 
@@ -18,7 +18,7 @@ The main HTML contains only verified personal information from the original CV/p
 4. Keep filenames simple: lowercase letters, numbers and hyphens work best.
 5. Empty data arrays show honest empty states — this is intentional.
 6. Do not rename or remove `data.js` or `main.js`; `index.html` loads them in that order.
-7. `images/hero.jpeg` is used in the Hero section. `images/1.jpeg`, `images/2.jpeg` and `images/3.jpeg` are in the gallery with neutral temporary captions marked for editing. Their filenames and locations were intentionally kept unchanged. Replace each `[Temporary caption — edit to describe ...]` text with your own caption when ready.
+7. `images/hero.jpeg` is used in the Hero section. `images/1.jpeg`, `images/3.jpeg` and `images/2.jpeg` appear in the gallery in that order with captions supplied by you. Their filenames and locations were intentionally kept unchanged. Alt text remains neutral and based only on what is visibly identifiable; edit it in `assets/js/data.js` if you want different wording.
 
 ---
 
@@ -193,9 +193,9 @@ Put the image in `assets/images/certificates/`. Do not add a certificate unless 
 
 ## Edit the sample quiz questions
 
-The quiz questions are in `PORTFOLIO_DATA.quizzes`:
+The quiz questions are in `PORTFOLIO_DATA.quizzes`. Each quiz currently contains 15 generic sample questions ordered from easier A1 items to more demanding B2 items:
 
-- `grammar`
+- `grammar` — present simple, present continuous, past simple, past continuous and future simple
 - `vocabulary`
 - `fillBlanks`
 - `correction`
@@ -204,12 +204,15 @@ Each question has:
 
 ```js
 {
+  level: "A1",
   question: "She ___ to school every day.",
   options: ["go", "goes", "going", "gone"],
   answer: 1,
   explanation: "Short explanation."
 }
 ```
+
+`level` is ordering metadata only; the quiz does not display it. Keep the quiz arrays in A1 → A2 → B1 → B2 order.
 
 `answer` is the zero-based index: `0` is the first option, `1` the second, etc.
 
@@ -219,7 +222,7 @@ These are clearly labelled sample questions. They are not your personal teaching
 
 ## Edit teaching philosophy
 
-Edit the five placeholder paragraphs directly in `index.html` inside the `#philosophy` section. Replace only the bracketed placeholder text. The CV-based card at the end contains verified information; leave it unless your CV truly changes.
+Edit the five teaching-approach paragraphs directly in `index.html` inside the `#philosophy` section. The final card is titled `Teaching Skills`; its wording comes from your CV, so change it only if your CV changes.
 
 ---
 
