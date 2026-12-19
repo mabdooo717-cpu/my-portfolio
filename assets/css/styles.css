@@ -216,6 +216,7 @@ html[data-theme="dark"] .modal { background: rgba(7,10,22,.72); }
 .skill-card p, .info-card p, .project-card p, .resource-card p, .certificate-card p { color: var(--muted); margin: 0; font-size: .91rem; }
 .philosophy-grid .info-card p { color: var(--ink); }
 html[data-theme="dark"] .philosophy-grid .info-card p { color: #1F2853; }
+html[data-theme="dark"] .philosophy-grid .info-card h3 { color: #1F2853; }
 .placeholder-note { display: inline-block; margin-top: 14px; color: #6c5688; background: #f7f3ff; border: 1px solid #e2d6f5; border-radius: 999px; padding: 5px 10px; font-size: .74rem; font-weight: 750; }
 
 /* Honest empty states and placeholder visuals */
