@@ -425,9 +425,11 @@
         actions.appendChild(preview);
 
         const download = createEl('a', 'btn btn-primary btn-small', 'Download');
-        if (item.file) {
-          download.href = item.file;
-          download.download = '';
+        const imageFile = item.preview && /\.(jpe?g|png|webp|gif|svg)$/i.test(item.preview) ? item.preview : null;
+        const downloadSource = item.file || imageFile;
+        if (downloadSource) {
+          download.href = downloadSource;
+          download.download = item.file ? '' : downloadSource.split('/').pop();
         } else {
           download.setAttribute('aria-disabled', 'true');
           download.classList.add('disabled');
@@ -435,7 +437,7 @@
         }
         actions.appendChild(download);
         card.appendChild(actions);
-        card.appendChild(createEl('span', 'placeholder-note', item.file ? 'Local file available' : 'Add local file to enable download'));
+        card.appendChild(createEl('span', 'placeholder-note', item.file ? 'Local file available' : imageFile ? 'Local image available' : 'Add local file to enable download'));
         grid.appendChild(card);
       });
     }

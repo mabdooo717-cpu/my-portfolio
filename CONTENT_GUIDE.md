@@ -153,7 +153,7 @@ Preview behaviour:
 
 - If `pdfPreview` or a `.pdf` `file` exists, **Preview** opens the PDF in the modal viewer.
 - If only `preview` exists, **Preview** opens the image.
-- **Download** is active only when `file` points to a real local file.
+- **Download** is active when `file` points to a real local file, or when `preview` points to a real local image; image-only resources download the displayed image.
 
 Valid resource categories:
 
