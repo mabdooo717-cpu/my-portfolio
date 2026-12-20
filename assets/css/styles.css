@@ -364,6 +364,7 @@ html[data-theme="dark"] .select-control { background: #151c38; color: #eef2ff; b
 .contact-link { display: flex; align-items: center; gap: 13px; padding: 14px 16px; border: 1px solid rgba(255,255,255,.2); border-radius: 12px; text-decoration: none; color: white; transition: background .2s; overflow-wrap: anywhere; }
 a.contact-link:hover { background: rgba(255,255,255,.09); }
 .contact-symbol { width: 36px; height: 36px; flex: 0 0 36px; border-radius: 10px; background: rgba(79,134,247,.2); color: #a9c5ff; display: grid; place-items: center; font-weight: 800; }
+.contact-symbol svg { width: 20px; height: 20px; display: block; }
 .contact-label { display: block; color: #aebbdc; font-size: .75rem; }
 footer { padding: 22px 0; color: #74809a; font-size: .82rem; }
 .footer-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
@@ -404,6 +405,10 @@ footer { padding: 22px 0; color: #74809a; font-size: .82rem; }
   .job { gap: 9px; padding: 23px; }
   .contact-grid { gap: 28px; }
   .result-count { margin-left: 0; }
+  .brand { font-size: 1rem; }
+  .nav-wrap { gap: 10px; min-height: 62px; }
+  .nav-actions { gap: 8px; }
+  #resources .toolbar { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
