@@ -312,6 +312,8 @@ html[data-theme="dark"] .select-control { background: #151c38; color: #eef2ff; b
 .job-date { color: var(--blue-dark); font-weight: 800; font-size: .86rem; }
 .job h3 { margin: 0 0 4px; font-size: 1.15rem; }
 html[data-theme="dark"] .job h3 { color: #1F2853; }
+html[data-theme="dark"] .job-place,
+html[data-theme="dark"] .job ul { color: #3d4f7a; }
 .job-place { color: var(--muted); font-size: .91rem; margin-bottom: 12px; }
 .job ul { margin: 0; padding-left: 19px; color: #58637e; }
 .job li + li { margin-top: 5px; }
