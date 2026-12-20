@@ -80,7 +80,7 @@ window.PORTFOLIO_DATA = {
       file: "assets/documents/presentations/Past simple.pptx"
     },
     {
-      title: "Present_Continuous_Interactive_Classroom",
+      title: "Present Continuous Interactive Classroom",
       description: "[Temporary description - edit in assets/js/data.js]",
       category: "PowerPoint Presentations",
       grade: "All Grades",
