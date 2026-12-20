@@ -409,7 +409,17 @@ footer { padding: 22px 0; color: #74809a; font-size: .82rem; }
   .floating-note { right: 0; bottom: 12px; }
   section { padding: 65px 0; }
   .about-mark { width: min(100%, 260px); }
-  .skills-grid, .philosophy-grid, .card-grid, .gallery-grid, .education-grid, .quiz-tabs, #resources-grid { grid-template-columns: 1fr; }
+  .skills-grid, .philosophy-grid, .card-grid, .gallery-grid, .education-grid, .quiz-tabs { grid-template-columns: 1fr; }
+  #resources-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  #resources-grid .resource-card { padding: 14px; }
+  #resources-grid .resource-thumb { margin: -14px -14px 12px; }
+  #resources-grid .resource-thumb-button { width: calc(100% + 28px); }
+  #resources-grid .resource-card h3 { font-size: .92rem; margin: 12px 0 6px; }
+  #resources-grid .resource-card p { font-size: .8rem; }
+  #resources-grid .resource-meta { gap: 6px; }
+  #resources-grid .meta-chip { font-size: .7rem; padding: 3px 7px; }
+  #resources-grid .card-actions { gap: 6px; padding-top: 14px; }
+  #resources-grid .btn-small { min-height: 34px; padding: 6px 9px; font-size: .74rem; }
   .job { gap: 9px; padding: 23px; }
   .contact-grid { gap: 28px; }
   .result-count { margin-left: 0; }
