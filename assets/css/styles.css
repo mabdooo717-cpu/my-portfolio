@@ -410,16 +410,16 @@ footer { padding: 22px 0; color: #74809a; font-size: .82rem; }
   section { padding: 65px 0; }
   .about-mark { width: min(100%, 260px); }
   .skills-grid, .philosophy-grid, .card-grid, .gallery-grid, .education-grid, .quiz-tabs { grid-template-columns: 1fr; }
-  #resources-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  #resources-grid .resource-card { padding: 14px; }
-  #resources-grid .resource-thumb { margin: -14px -14px 12px; }
-  #resources-grid .resource-thumb-button { width: calc(100% + 28px); }
-  #resources-grid .resource-card h3 { font-size: .92rem; margin: 12px 0 6px; }
-  #resources-grid .resource-card p { font-size: .8rem; }
-  #resources-grid .resource-meta { gap: 6px; }
-  #resources-grid .meta-chip { font-size: .7rem; padding: 3px 7px; }
-  #resources-grid .card-actions { gap: 6px; padding-top: 14px; }
-  #resources-grid .btn-small { min-height: 34px; padding: 6px 9px; font-size: .74rem; }
+  #resources-grid { grid-template-columns: 1fr; gap: 14px; }
+  #resources-grid .resource-card { padding: 18px; }
+  #resources-grid .resource-thumb { margin: -18px -18px 14px; }
+  #resources-grid .resource-thumb-button { width: calc(100% + 36px); }
+  #resources-grid .resource-card h3 { font-size: 1rem; margin: 14px 0 6px; overflow-wrap: anywhere; word-break: break-word; }
+  #resources-grid .resource-card p { font-size: .86rem; overflow-wrap: anywhere; }
+  #resources-grid .resource-meta { gap: 7px; }
+  #resources-grid .meta-chip { font-size: .72rem; padding: 4px 8px; }
+  #resources-grid .card-actions { gap: 8px; padding-top: 16px; }
+  #resources-grid .btn-small { min-height: 38px; padding: 7px 12px; font-size: .8rem; }
   .job { gap: 9px; padding: 23px; }
   .contact-grid { gap: 28px; }
   .result-count { margin-left: 0; }
