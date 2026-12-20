@@ -284,13 +284,19 @@ html[data-theme="dark"] .select-control { background: #151c38; color: #eef2ff; b
 .card-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: auto; padding-top: 20px; }
 
 /* Resources */
+#resources-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+#resources-grid .resource-card { padding: 20px; }
 .resource-thumb { margin: -25px -25px 20px; background: #f9fbff; aspect-ratio: 4 / 3; overflow: hidden; }
+#resources-grid .resource-thumb { margin: -20px -20px 16px; }
 .resource-thumb-button { width: calc(100% + 50px); padding: 0; border: 0; cursor: pointer; text-align: inherit; display: block; }
+#resources-grid .resource-thumb-button { width: calc(100% + 40px); }
 .resource-thumb-button:hover img { transform: scale(1.02); }
 .resource-thumb img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; transition: transform .25s ease; }
 .resource-thumb .placeholder-box { width: 100%; height: 100%; min-height: 0; border: 0; border-radius: 0; }
 .file-badge { display: inline-flex; align-items: center; background: var(--navy); color: white; border-radius: 7px; padding: 4px 9px; font-size: .72rem; font-weight: 800; letter-spacing: .04em; }
 .resource-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+#resources-grid .resource-card h3 { font-size: .98rem; margin: 14px 0 6px; }
+#resources-grid .resource-card p { font-size: .86rem; }
 .resource-meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
 .meta-chip { background: var(--soft); border: 1px solid var(--line); color: #4a5673; border-radius: 7px; padding: 4px 9px; font-size: .75rem; font-weight: 700; }
 
@@ -373,6 +379,7 @@ footer { padding: 22px 0; color: #74809a; font-size: .82rem; }
   nav { gap: 14px; }
   nav a { font-size: .8rem; }
   .skills-grid, .philosophy-grid, .card-grid, .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  #resources-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 850px) {
   .hero-grid { gap: 28px; }
@@ -380,6 +387,7 @@ footer { padding: 22px 0; color: #74809a; font-size: .82rem; }
   .about-grid { gap: 35px; }
   .quiz-layout { grid-template-columns: 1fr; }
   .quiz-tabs { grid-template-columns: repeat(2, 1fr); }
+  #resources-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 900px) {
   .nav-wrap { min-height: 68px; }
