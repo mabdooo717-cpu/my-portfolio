@@ -409,7 +409,7 @@ footer { padding: 22px 0; color: #74809a; font-size: .82rem; }
   .floating-note { right: 0; bottom: 12px; }
   section { padding: 65px 0; }
   .about-mark { width: min(100%, 260px); }
-  .skills-grid, .philosophy-grid, .card-grid, .gallery-grid, .education-grid, .quiz-tabs { grid-template-columns: 1fr; }
+  .skills-grid, .philosophy-grid, .card-grid, .gallery-grid, .education-grid, .quiz-tabs, #resources-grid { grid-template-columns: 1fr; }
   .job { gap: 9px; padding: 23px; }
   .contact-grid { gap: 28px; }
   .result-count { margin-left: 0; }
